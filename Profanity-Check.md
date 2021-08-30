@@ -12,7 +12,7 @@ Note: there is a test project that you can use to validate that everything is ok
 this is the following official [AWS](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/dotnet-core-tutorial.html) to deploy a net core app.
 
 ## Deployment Diagram
-[Deployment Diagram](https://imgur.com/a/U4ffKFC))
+[Deployment Diagram](https://imgur.com/a/U4ffKFC)
 
 ## Propose any ideas on how to improve the performance or resilience of the service
 * Improve the search algorithm for the banned words may be using precalculated REGEX and building them dynamically according to the text.
