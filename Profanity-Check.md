@@ -1,5 +1,5 @@
 ## Architecture Diagram 
-![Architecture diagram](https://imgur.com/a/UlB32rT)
+[Architecture Diagram](https://imgur.com/a/UlB32rT)
 ## App demonstration
 1. clone repository to your local machine.
 2. Restore all NuGet packages.
